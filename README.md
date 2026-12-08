@@ -8,14 +8,23 @@ The workflow is designed to explore protein sequence diversity and its potential
 
 ## Workflow
 
-1. Protein-to-genome spliced alignment using Miniprot.
-2. GFF preprocessing.
-3. Coding sequence extraction and protein translation using Gffread.
-4. Basic sequence quality control using SeqKit.
-5. Multiple protein sequence alignment using MAFFT.
-6. Identification of variable amino acid positions.
-7. In silico tryptic digestion and monoisotopic peptide mass calculation.
-8. Optional modelling of peptide modifications.
+```mermaid
+flowchart TD
+    A[Reference protein FASTA] --> C[Miniprot]
+    B[Genome assembly FASTA] --> C
+    C --> D[GFF preprocessing]
+    D --> E[Gffread: CDS and protein reconstruction]
+    E --> F[Sequence quality control]
+    F --> G[MAFFT protein alignment]
+    G --> H[Amino acid variation analysis]
+    F --> I[In silico tryptic digestion]
+    I --> J[Monoisotopic peptide masses]
+    J --> K[Modification modelling]
+    K --> L[Theoretical peptide reference database]
+    H --> M[Scientific visualization]
+    J --> M
+    L --> N[Peptide mass searching]
+```
 
 ## Dependencies
 
