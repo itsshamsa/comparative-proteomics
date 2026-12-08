@@ -1,0 +1,9 @@
+Software versions
+Recorded: mar. 08 déc. 2026 17:24:10 CET
+
+0.18-r281
+0.12.7
+v7.505 (2022/Apr/10)
+seqkit v2.9.0
+Python 3.13.5
+GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)

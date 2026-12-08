@@ -1,0 +1,29 @@
+# Genome sequences and indexes
+*.fasta
+*.fa
+*.fna
+*.faa
+*.fastq
+*.gz
+*.fai
+*.mpi
+
+# Generated outputs
+test_*/
+results/
+databases/
+genomes/
+examples/
+
+# Alignment files
+*.bam
+*.sam
+*.csi
+*.bai
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Logs
+*.log
